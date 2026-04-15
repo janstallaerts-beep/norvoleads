@@ -1,0 +1,30 @@
+{
+  "default_region": "Vlaanderen",
+  "default_limit": 5,
+  "min_score_threshold": 6,
+  "target_categories": [
+    "dakwerkers",
+    "schrijnwerkers",
+    "ramen en deuren",
+    "renovatiebedrijven",
+    "aannemers"
+  ],
+  "export_filename": "leads_export.json",
+  "haiku_settings": {
+    "max_tokens": 100,
+    "temperature": 0.7
+  },
+  "message_settings": {
+    "language": "nl",
+    "tone": "professional",
+    "max_length": 150
+  },
+  "scraping": {
+    "timeout": 10,
+    "retry_attempts": 2,
+    "sources": [
+      "pagesblanches",
+      "vand"
+    ]
+  }
+}

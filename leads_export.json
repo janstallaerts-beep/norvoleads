@@ -1,0 +1,156 @@
+[
+  {
+    "lead": {
+      "name": "DakWorks Vlaanderen",
+      "category": "Dakwerker",
+      "address": "Antwerpen, Vlaanderen",
+      "phone": "+32494123456",
+      "email": "info@dakworks.be"
+    },
+    "qualification": {
+      "score": 9,
+      "reason": "Excellent KMO prospect - professional, established",
+      "message": "Hoi, we hebben potentiele klanten voor dakwerk in je regio via Norvo. Interesse in meer info?"
+    }
+  },
+  {
+    "lead": {
+      "name": "RoofPro Solutions",
+      "category": "Dakwerker",
+      "address": "Gent, Vlaanderen",
+      "phone": "+32496789012",
+      "email": "contact@roofpro.be"
+    },
+    "qualification": {
+      "score": 9,
+      "reason": "Excellent KMO prospect - professional, established",
+      "message": "Hoi, we hebben potentiele klanten voor dakwerk in je regio via Norvo. Interesse in meer info?"
+    }
+  },
+  {
+    "lead": {
+      "name": "Dakdekkers Expert",
+      "category": "Dakwerker",
+      "address": "Brugge, Vlaanderen",
+      "phone": "+32495551234",
+      "email": "expert@dakdekkers.be"
+    },
+    "qualification": {
+      "score": 9,
+      "reason": "Excellent KMO prospect - professional, established",
+      "message": "Hoi, we hebben potentiele klanten voor dakwerk in je regio via Norvo. Interesse in meer info?"
+    }
+  },
+  {
+    "lead": {
+      "name": "Schrijnwerk Premium",
+      "category": "Schrijnwerker",
+      "address": "Brussel",
+      "phone": "+32487654321",
+      "email": "info@schrijnwerk.be"
+    },
+    "qualification": {
+      "score": 9,
+      "reason": "Excellent KMO prospect - professional, established",
+      "message": "Hallo, we hebben leads voor schrijnwerk in je gebied. Binnenkort meer details. Kan je bereikt worden?"
+    }
+  },
+  {
+    "lead": {
+      "name": "Custom Woodwork",
+      "category": "Schrijnwerker",
+      "address": "Leuven, Vlaanderen",
+      "phone": "+32492468135",
+      "email": "hello@woodwork.be"
+    },
+    "qualification": {
+      "score": 9,
+      "reason": "Excellent KMO prospect - professional, established",
+      "message": "Hallo, we hebben leads voor schrijnwerk in je gebied. Binnenkort meer details. Kan je bereikt worden?"
+    }
+  },
+  {
+    "lead": {
+      "name": "Ramen & Deuren Experts",
+      "category": "Ramen & Deuren",
+      "address": "Mechelen, Vlaanderen",
+      "phone": "+32488776655",
+      "email": "sales@ramenendeuren.be"
+    },
+    "qualification": {
+      "score": 9,
+      "reason": "Excellent KMO prospect - professional, established",
+      "message": "Hallo, we hebben leads voor Ramen & Deuren in je regio. Interesse?"
+    }
+  },
+  {
+    "lead": {
+      "name": "WindowPro",
+      "category": "Ramen & Deuren",
+      "address": "Brugge, Vlaanderen",
+      "phone": "+32499112233",
+      "email": "info@windowpro.be"
+    },
+    "qualification": {
+      "score": 9,
+      "reason": "Excellent KMO prospect - professional, established",
+      "message": "Hallo, we hebben leads voor Ramen & Deuren in je regio. Interesse?"
+    }
+  },
+  {
+    "lead": {
+      "name": "Renovatie Experts",
+      "category": "Renovatiebedrijf",
+      "address": "Kortrijk, Vlaanderen",
+      "phone": "+32485332211",
+      "email": "contact@renovatie.be"
+    },
+    "qualification": {
+      "score": 9,
+      "reason": "Excellent KMO prospect - professional, established",
+      "message": "Hallo, we hebben renovatieprojecten voor je gebied. Kan je morgen even bellen?"
+    }
+  },
+  {
+    "lead": {
+      "name": "Total Renovation",
+      "category": "Renovatiebedrijf",
+      "address": "Hasselt, Vlaanderen",
+      "phone": "+32493445566",
+      "email": "info@totalrenovation.be"
+    },
+    "qualification": {
+      "score": 9,
+      "reason": "Excellent KMO prospect - professional, established",
+      "message": "Hallo, we hebben renovatieprojecten voor je gebied. Kan je morgen even bellen?"
+    }
+  },
+  {
+    "lead": {
+      "name": "Aannemersbedrijf De Backer",
+      "category": "Aannemer",
+      "address": "Tongeren, Vlaanderen",
+      "phone": "+32487778899",
+      "email": "contact@debacker.be"
+    },
+    "qualification": {
+      "score": 9,
+      "reason": "Excellent KMO prospect - professional, established",
+      "message": "Hoi, leads voor bouwwerk in je regio. Interesse in gratis demo van Norvo CRM?"
+    }
+  },
+  {
+    "lead": {
+      "name": "Bouwbedrijf Maes",
+      "category": "Aannemer",
+      "address": "Hasselt, Vlaanderen",
+      "phone": "+32494556677",
+      "email": "info@maes-bouw.be"
+    },
+    "qualification": {
+      "score": 9,
+      "reason": "Excellent KMO prospect - professional, established",
+      "message": "Hoi, leads voor bouwwerk in je regio. Interesse in gratis demo van Norvo CRM?"
+    }
+  }
+]
